@@ -1,0 +1,30 @@
+# === Python / FastAPI ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+venv/
+.env/
+
+# Model files (if large, avoid pushing directly)
+*.h5
+*.keras
+# === Node / React ===
+node_modules/
+dist/
+build/
+.env.local
+.env.development
+.env.production
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+plants/
