@@ -1,5 +1,3 @@
-# potato-disease-classifier
-
 # 🥔 Potato Disease Classifier
 
 A full-stack **Deep Learning** project to detect and classify diseases in potato plant leaves using **image classification** with a Convolutional Neural Network (CNN). This tool automatically predicts whether a plant leaf is **Healthy** or affected by common diseases like **Early Blight** and **Late Blight**, helping in early diagnosis and crop management.
